@@ -1,6 +1,6 @@
 [project]
 name = "iflow-mcp_galaxyxieyu-didatodolist"
-version = "0.1.0"
+version = "0.1.1"
 description = "滴答清单 MCP 服务 - 允许AI模型通过MCP协议操作滴答清单待办事项"
 readme = "README.md"
 requires-python = ">=3.8"
@@ -45,7 +45,7 @@ dev = [
 ]
 
 [project.scripts]
-didatodolist-mcp = "main:main"
+didatodolist-mcp = "didatodolist_mcp:main"
 
 [project.urls]
 Homepage = "https://github.com/GalaxyXieyu/didatodolist-mcp"
@@ -61,3 +61,6 @@ packages = ["tools", "utils", "models"]
 
 [tool.hatch.build.targets.sdist]
 packages = ["tools", "utils", "models"]
+
+[tool.hatch.build.targets.wheel.shared-data]
+"data" = "data"
